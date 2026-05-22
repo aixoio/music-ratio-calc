@@ -3,6 +3,7 @@ import "../styles/global.css";
 import Layout from "../layouts/Layout.astro";
 import Info from "../components/Info.astro";
 import Calc from "../components/Calc.vue";
+import License from "../components/License.astro";
 ---
 
 <Layout>
@@ -10,4 +11,5 @@ import Calc from "../components/Calc.vue";
     <br />
     <br />
     <Calc client:load />
+    <License />
 </Layout>
