@@ -1,9 +1,13 @@
 ---
 import "../styles/global.css";
 import Layout from "../layouts/Layout.astro";
-import Info from "../components/info.astro";
+import Info from "../components/Info.astro";
+import Calc from "../components/Calc.vue";
 ---
 
 <Layout>
     <Info />
+    <br />
+    <br />
+    <Calc client:load />
 </Layout>
