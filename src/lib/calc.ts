@@ -9,3 +9,14 @@ export function calcuate_monthy(true_monthy: number): number {
 
   return true_monthy + nonce;
 }
+
+export function calcuate_ratio_to_ref(
+  ref_point: number,
+  target: number,
+): number {
+  if (ref_point == 0 || target == 0) {
+    return 0;
+  }
+
+  return round_to_two_places(target / ref_point);
+}
